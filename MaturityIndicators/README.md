@@ -30,6 +30,8 @@ At this time, there is no formal process for adoption of Maturity Indicators (in
 
 # HOW TO CREATE A NEW MATURITY INDICATOR TEST
 
+> **DEPRECATED.** This section describes how tests were built and registered for the FAIR Evaluator, which is no longer maintained. Its code is archived in the [legacy-evaluator-final release](https://github.com/FAIRMetrics/Metrics/releases/tag/legacy-evaluator-final). New tests follow the OSTrails test API and are registered with [FAIR Champion](https://w3id.org/FAIR-Champion); see [FAIR-Core-Tests](https://github.com/wilkinsonlab/FAIR-Core-Tests) and [Community-FAIR-Tests](https://github.com/wilkinsonlab/Community-FAIR-Tests) for examples.
+
 With the goal of providing an objective, automated way of testing (meta)data resources against the Maturity Indicators, the Authorship Group have created the FAIR Evaluator, which is running as a demonstration service at http://w3id.org/FAIR_Evaluator.  The Evaluator provides a registry and execution functions for:
 
 * MI Tests
@@ -90,7 +92,7 @@ The "score" of the MI Test is the value of the "SIO:000300" (has_value) predicat
 
 **NOTE** No other information may be provided to the MI Test beyond the **metadata** GUID.  The purpose of FAIR MI Tests is to determine if machines can find, access, and "interpret" (meta)data, thus it is a firm requirement that only the metadata GUID may be given to the test.  The aspect of FAIRness being evaluated **must** be automatically discernable using that metadata.
 
-This MI Test is registered by either HTTP POST of properly formatted JSON to the Evaluator registry (see API here:https://github.com/FAIRMetrics/Metrics/tree/master/MetricsEvaluatorCode/Ruby/fairmetrics), or by visiting the [manual submission page](https://w3id.org/FAIR_Evaluator/metrics/new], where the form field on that page asks for the URL of the MI Test's YAML document.
+This MI Test is registered by either HTTP POST of properly formatted JSON to the Evaluator registry (see API here:https://github.com/FAIRMetrics/Metrics/tree/legacy-evaluator-final/MetricsEvaluatorCode/Ruby/fairmetrics), or by visiting the [manual submission page](https://w3id.org/FAIR_Evaluator/metrics/new], where the form field on that page asks for the URL of the MI Test's YAML document.
 
 Once registered, a MI Test can be included in new MI Collections, and used by the Evaluator software for automated testing of data resources.
 
