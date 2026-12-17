@@ -10,6 +10,8 @@ The documentation for the old "Gen1" and Gen2" Metrics are retained, but they ar
 
 Anything in the ['MaturityIndicators'](https://github.com/FAIRMetrics/Metrics/tree/master/MaturityIndicators) should not be used.
 
+The FAIR Evaluator is also **DEPRECATED**. Its code (the `MetricsEvaluatorCode/` folder: the Evaluator application and its Gen2 test implementations) has been removed from this repository. The last version is archived in the [legacy-evaluator-final release](https://github.com/FAIRMetrics/Metrics/releases/tag/legacy-evaluator-final), as a downloadable zip and as the `legacy-evaluator-final` git tag. For automated FAIR assessment use [FAIR Champion](https://w3id.org/FAIR-Champion), with tests from [FAIR-Core-Tests](https://github.com/wilkinsonlab/FAIR-Core-Tests) and [Community-FAIR-Tests](https://github.com/wilkinsonlab/Community-FAIR-Tests).
+
 
 # OLD DOCUMENTATION
 
@@ -20,7 +22,7 @@ The folder ['MaturityIndicators'](https://github.com/FAIRMetrics/Metrics/tree/ma
 * Generation-1 (Gen1) questionnaire-style Maturity Indicator tests
 * Generation-2 (Gen2) automatable Maturity Indicator tests.
 
-Only Gen2 tests function with the current version of the [Evaluator software](https://w3id.org/AmIFAIR).
+Only Gen2 tests functioned with the (now deprecated) [Evaluator software](https://w3id.org/AmIFAIR); its code is archived in the [legacy-evaluator-final release](https://github.com/FAIRMetrics/Metrics/releases/tag/legacy-evaluator-final).
 
 ## Directly Related Work
 * [FAIR Metrics Group](http://www.fairmetrics.org/)
