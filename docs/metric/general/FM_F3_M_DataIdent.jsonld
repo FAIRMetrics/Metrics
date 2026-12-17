@@ -21,7 +21,7 @@
         "@type": "xsd:anyURI",
         "@value": "https://w3id.org/fair-metrics/general/FM_F3_M_DataIdent"
       },
-      "dc:title": "FAIR Metric - F3 - Metadata - includes its own identifier",
+      "dc:title": "FAIR Metric - F3 - Metadata - includes the identifier of the research object",
       "http://vivoweb.org/ontology/core#abbreviation": "FM_F3_M_DataIdent",
       "dcat:landingPage": {
         "@id": "https://w3id.org/fair-metrics/general/FM_F3_M_DataIdent"
@@ -38,10 +38,10 @@
       },
       "dcat:contactPoint": [
         {
-          "@id": "_:g468160"
+          "@id": "_:g468140"
         },
         {
-          "@id": "_:g468180"
+          "@id": "_:g468160"
         }
       ],
       "https://w3id.org/ftr#status": {
@@ -71,7 +71,7 @@
       }
     },
     {
-      "@id": "_:g468160",
+      "@id": "_:g468140",
       "@type": "vcard:Individual",
       "vcard:fn": "Allyson L. Lister",
       "http://vivoweb.org/ontology/core#orcidId": {
@@ -82,7 +82,7 @@
       }
     },
     {
-      "@id": "_:g468180",
+      "@id": "_:g468160",
       "@type": "vcard:Individual",
       "vcard:fn": "Mark D. Wilkinson",
       "vcard:organization-name": "Wilkinson Laboratory, UPM, Madrid",

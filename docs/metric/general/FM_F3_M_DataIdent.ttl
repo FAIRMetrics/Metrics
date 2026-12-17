@@ -15,7 +15,7 @@
     rdfs:isDefinedBy            <https://fairmetrics.github.io/Metrics/metric/general/FM_F3_M_DataIdent.ttl> ;
 
     ftr:identifier            "https://w3id.org/fair-metrics/general/FM_F3_M_DataIdent"^^xsd:anyURI ;
-    dcterms:title             "FAIR Metric - F3 - Metadata - includes its own identifier" ;
+    dcterms:title             "FAIR Metric - F3 - Metadata - includes the identifier of the research object" ;
     vivo:abbreviation         "FM_F3_M_DataIdent" ;
     dcat:landingPage          <https://w3id.org/fair-metrics/general/FM_F3_M_DataIdent> ;
 
